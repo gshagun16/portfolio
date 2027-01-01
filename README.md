@@ -79,6 +79,7 @@ Open the project folder and run the `index.html` file in your browser, or use th
 
 ---
 
+
 ## Author
 
 **Shagun Gupta**
